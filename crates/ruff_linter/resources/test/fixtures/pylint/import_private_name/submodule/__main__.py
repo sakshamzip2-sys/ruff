@@ -1,5 +1,6 @@
 # Errors.
 from _a import b
+import _pytest.outcomes
 from c._d import e
 from _f.g import h
 from i import _j
